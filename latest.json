@@ -1,61 +1,16 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T12:55:02.017Z",
+  "generatedAt": "2026-12-11T13:00:02.026Z",
   "symbol": "BTCUSDT",
   "source": "BINANCE",
   "sourceHost": "https://api-gcp.binance.com",
   "fallbackUsed": false,
   "price": {
-    "value": 46742.75,
-    "timestamp": 1796993702957
+    "value": 46736.66,
+    "timestamp": 1796994003470
   },
   "candles": {
     "1m": [
-      {
-        "openTime": 1796979300000,
-        "closeTime": 1796979359999,
-        "open": 46556.86,
-        "high": 46556.87,
-        "low": 46541.93,
-        "close": 46550.88,
-        "volume": 6.53036
-      },
-      {
-        "openTime": 1796979360000,
-        "closeTime": 1796979419999,
-        "open": 46550.87,
-        "high": 46559.14,
-        "low": 46529.08,
-        "close": 46541.35,
-        "volume": 4.01526
-      },
-      {
-        "openTime": 1796979420000,
-        "closeTime": 1796979479999,
-        "open": 46541.35,
-        "high": 46547.92,
-        "low": 46483.69,
-        "close": 46483.69,
-        "volume": 26.79594
-      },
-      {
-        "openTime": 1796979480000,
-        "closeTime": 1796979539999,
-        "open": 46483.7,
-        "high": 46506.64,
-        "low": 46468.27,
-        "close": 46496.24,
-        "volume": 29.51338
-      },
-      {
-        "openTime": 1796979540000,
-        "closeTime": 1796979599999,
-        "open": 46496.24,
-        "high": 46523.76,
-        "low": 46496.24,
-        "close": 46515.2,
-        "volume": 7.45713
-      },
       {
         "openTime": 1796979600000,
         "closeTime": 1796979659999,
@@ -2170,18 +2125,54 @@
         "low": 46738.76,
         "close": 46769.2,
         "volume": 12.31904
+      },
+      {
+        "openTime": 1796993700000,
+        "closeTime": 1796993759999,
+        "open": 46769.2,
+        "high": 46769.2,
+        "low": 46733.81,
+        "close": 46740.09,
+        "volume": 12.6245
+      },
+      {
+        "openTime": 1796993760000,
+        "closeTime": 1796993819999,
+        "open": 46740.1,
+        "high": 46740.1,
+        "low": 46720.38,
+        "close": 46720.38,
+        "volume": 7.70729
+      },
+      {
+        "openTime": 1796993820000,
+        "closeTime": 1796993879999,
+        "open": 46720.39,
+        "high": 46727.24,
+        "low": 46710.58,
+        "close": 46713.68,
+        "volume": 8.29428
+      },
+      {
+        "openTime": 1796993880000,
+        "closeTime": 1796993939999,
+        "open": 46713.68,
+        "high": 46734.13,
+        "low": 46705.26,
+        "close": 46734.13,
+        "volume": 14.83775
+      },
+      {
+        "openTime": 1796993940000,
+        "closeTime": 1796993999999,
+        "open": 46734.12,
+        "high": 46755.93,
+        "low": 46725.54,
+        "close": 46755.92,
+        "volume": 9.95855
       }
     ],
     "15m": [
-      {
-        "openTime": 1796936400000,
-        "closeTime": 1796937299999,
-        "open": 47336.85,
-        "high": 47459.27,
-        "low": 47239.71,
-        "close": 47446.61,
-        "volume": 262.80777
-      },
       {
         "openTime": 1796937300000,
         "closeTime": 1796938199999,
@@ -2739,18 +2730,18 @@
         "low": 46666.78,
         "close": 46681.17,
         "volume": 273.56178
+      },
+      {
+        "openTime": 1796993100000,
+        "closeTime": 1796993999999,
+        "open": 46681.17,
+        "high": 46780.79,
+        "low": 46641.84,
+        "close": 46755.92,
+        "volume": 187.34552
       }
     ],
     "1h": [
-      {
-        "openTime": 1796734800000,
-        "closeTime": 1796738399999,
-        "open": 47632.38,
-        "high": 47781.66,
-        "low": 47355,
-        "close": 47633.11,
-        "volume": 1442.80206
-      },
       {
         "openTime": 1796738400000,
         "closeTime": 1796741999999,
@@ -3380,6 +3371,15 @@
         "low": 46787,
         "close": 46946.51,
         "volume": 1120.6219
+      },
+      {
+        "openTime": 1796990400000,
+        "closeTime": 1796993999999,
+        "open": 46946.51,
+        "high": 46962.75,
+        "low": 46641.84,
+        "close": 46755.92,
+        "volume": 891.29756
       }
     ],
     "4h": [
@@ -4189,7 +4189,7 @@
   "health": {
     "status": "OK",
     "fresh": true,
-    "lastClosed15m": "2026-12-11T12:44:59.999Z",
+    "lastClosed15m": "2026-12-11T12:59:59.999Z",
     "lookback15mMinutes": 945,
     "validationErrors": []
   },
